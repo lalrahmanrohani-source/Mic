@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="LAL MIC Bluetooth live microphone monitor">
+  <title>LAL MIC – Bluetooth</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="brand-mark">LM</div>
+      <div><h1>LAL MIC</h1><p>BLUETOOTH · VERSION 1.0</p></div>
+      <span class="pill" id="statusPill">READY</span>
+    </header>
+
+    <section class="hero">
+      <div class="mic-ring" id="micRing"><span class="mic">🎙️</span></div>
+      <h2>Live Microphone</h2>
+      <p id="statusText">Connect your Bluetooth earbuds, then start the microphone.</p>
+      <button id="startBtn" class="primary">▶ &nbsp; START LISTENING</button>
+      <button id="stopBtn" class="stop" disabled>■ &nbsp; STOP</button>
+    </section>
+
+    <section class="panel">
+      <div class="panel-title"><span>OUTPUT VOLUME</span><strong id="volumeValue">70%</strong></div>
+      <input id="volume" type="range" min="0" max="100" value="70">
+      <div class="range-labels"><span>LOW</span><span>HIGH</span></div>
+    </section>
+
+    <section class="panel info">
+      <h3>Connection guide</h3>
+      <ol>
+        <li>Connect your Bluetooth earbuds in Android Settings.</li>
+        <li>Keep the earbuds selected for <b>Media audio</b>.</li>
+        <li>Return here and tap <b>Start Listening</b>.</li>
+        <li>Allow microphone access when Chrome asks.</li>
+      </ol>
+    </section>
+
+    <p class="notice">This app plays microphone audio live. It does not record or save your voice.</p>
+    <footer>LAL MIC · Made for Android</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
