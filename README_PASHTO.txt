@@ -1,21 +1,26 @@
-LAL MIC – Bluetooth نسخه 1.0
+LAL MIC – Bluetooth v1.0.2 (PWA)
 
-د GitHub Pages لپاره:
-1) ZIP فایل Extract کړئ.
-2) د فولډر ټول فایلونه او icons فولډر د GitHub repository اصلي (root) برخې ته Upload کړئ.
-3) په GitHub کې Settings > Pages ته لاړ شئ.
-4) Deploy from a branch وټاکئ، Branch = main او Folder = /(root) وټاکئ.
-5) Save وکړئ او د Pages لینک په Android Chrome کې خلاص کړئ.
-6) لومړی Bluetooth غوږۍ د موبایل له Settings سره وصل کړئ. د Media audio اختیار فعال وي.
-7) په Chrome کې اپ خلاص کړئ، د مایکروفون اجازه ورکړئ او START LISTENING کېکاږئ.
-8) د Chrome مینو (⋮) څخه Add to Home screen / Install app وټاکئ.
+IMPORTANT: ZIP کې فایلونه مستقیم Root کې دي. د GitHub repository ته د فولډر دننه فولډر مه پورته کوئ.
 
-مهم:
-- دا د GitHub Pages ویب اپ (PWA) دی، اصلي Native Android APK نه دی.
-- د Bluetooth غږ د Android د ټاکل شوي Media output له لارې ځي؛ اپلیکیشن په خپله Bluetooth وسیله نه ټاکي.
-- ځینې Android موبایلونه/غوږۍ ممکن ځنډ ولري یا د مایکروفون د فعالېدو پر مهال د Bluetooth آډیو کیفیت بدل کړي.
-- د مایکروفون اجازه یوازې د HTTPS له لارې کار کوي؛ GitHub Pages HTTPS برابروي.
-- د لومړي ځل لپاره انټرنېټ ته اړتیا ده چې اپ خلاص او نصب شي. وروسته د اپ فایلونه Offline هم پرانیستل کېدای شي، خو د مایکروفون ژوندی کار د Android/Chrome د اجازو او Audio output په شتون پورې تړلی دی.
-- غږ نه ثبتېږي او نه کوم سرور ته لېږل کېږي؛ په همدې موبایل کې د Web Audio له لارې پلی کېږي.
+GitHub Pages:
+1) ZIP Extract کړئ.
+2) د Extract شوي فولډر ټول فایلونه او فولډرونه (index.html, app.js, style.css, sw.js, manifest.webmanifest, icons, assets) مستقیم د Repository اصلي پاڼې ته Upload کړئ.
+3) Commit changes وکړئ.
+4) Settings > Pages > Deploy from a branch > main > /(root) > Save.
+5) د GitHub Pages لینک په Chrome کې خلاص کړئ. لینک باید د index.html پر ځای د پروژې اصلي URL وي.
+6) د Chrome ⋮ مینو کې Install app یا Add to Home screen وټاکئ.
+7) Bluetooth غوږۍ لومړی د Android Settings کې وصل کړئ او Media audio فعال کړئ.
+8) اپ خلاص کړئ، START LISTENING کېکاږئ او د Microphone permission لپاره Allow وټاکئ.
 
-- اصلي عکس د اپ آیکن او د مایکروفون د انځور پر ځای شامل شوی؛ عکس په اپ کې Offline هم Cache کېږي.
+که Install نه ښکاري:
+- ډاډ ترلاسه کړئ چې URL په https:// پیل کېږي.
+- د GitHub Pages پاڼه باید د 404 پر ځای په سمه توګه خلاصه شي.
+- Chrome کې د پاڼې معلومات/Permissions وګورئ او بیا پاڼه Reload کړئ.
+- که پخوانی اپ نصب وي، لومړی یې Uninstall کړئ، بیا د نوي URL له لارې نصب کړئ.
+
+مهم محدودیتونه:
+- دا Chrome-installable PWA ده، Native Android APK نه ده.
+- عکس د اپ آیکن او د مایکروفون د پخواني انځور پر ځای ښودل کېږي؛ اصلي عکس په assets کې ساتل شوی.
+- غږ په موبایل کې د Web Audio له لارې پلی کېږي او باید Bluetooth د Android د Media output په توګه وصل وي.
+- د مایکروفون ژوندی غږ او Bluetooth ځنډ د موبایل، Android او Chrome له چلند سره تړاو لري.
+- د مایکروفون کار د HTTPS او د کاروونکي د Allow اجازې ته اړتیا لري.
